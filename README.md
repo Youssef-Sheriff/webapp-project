@@ -1,6 +1,6 @@
 # WebApp Project
 
-This is a sample web application project used for Git fundamentals and branch management practice.
+This project includes a modern responsive user interface.
 
 ## Login Feature
 
