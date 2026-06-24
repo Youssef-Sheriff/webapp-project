@@ -1,6 +1,6 @@
 # WebApp Project
 
-This project includes backend API integration and deployment automation.
+This project includes a modern responsive user interface, backend API integration, and deployment automation.
 
 ## Login Feature
 
